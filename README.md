@@ -85,7 +85,7 @@ Add only what your exchange needs. Each one is a single payment and installs fro
 | [Sub-accounts and institutional API](https://freecodes.in/products/sub-accounts-institutional-api) | [Community](https://freecodes.in/products/community) and [audio rooms](https://freecodes.in/products/audio-rooms) | [Crypto loans](https://freecodes.in/products/crypto-loans) |
 | [Telegram trading bot](https://freecodes.in/products/telegram-trading-bot) | [Staff management](https://freecodes.in/products/staff-management) | [Mobile app back end](https://freecodes.in/products/mobile-app) |
 
-## See it in five minutes
+## Watch the five-minute video
 
 <p align="center">
   <a href="https://www.youtube.com/watch?v=zZGdQsYZoVw"><img src="assets/crypto-exchange-script-video.webp" alt="Video: Binance clone script with full source code, admin panel and app" width="100%"></a>
